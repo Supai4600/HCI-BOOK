@@ -1,6 +1,5 @@
-import { bootstrapApplication } from '@angular/platform-browser';
-import { appConfig } from './app/app.config';
-import { AppComponent } from './app/app.component';
+import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
+import { LoginPageComponent } from './app/login-page/login-page.component'; // นำเข้า LoginPageComponent
 
-bootstrapApplication(AppComponent, appConfig)
-  .catch((err) => console.error(err));
+platformBrowserDynamic().bootstrapModule(LoginPageComponent)  // บูตจาก LoginPageComponent
+  .catch(err => console.error(err));
